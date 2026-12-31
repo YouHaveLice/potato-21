@@ -1,22 +1,34 @@
-# potato-21 🥔
+# POTATO-21 🥔
 
-A tiny repository with an unreasonable amount of potato energy.
+**Build 67.21: the Potato Chaos Hub.**
 
-## Contents
+A tiny internet bunker for the crew, Bad Apple, and a terminal that should probably not have administrator privileges.
 
-- `potato.txt`: the official potato declaration.
-- `hummus.js`: a tiny Hummus-powered diagnostic.
+## Open the hub
 
-## Potato status
+Open [index.html](index.html), or enable GitHub Pages in the repository settings to publish it as a website.
 
-- Brain cells: 1
-- Confidence: 21
-- Potatoes: yes
+## Features
+
+- **Bad Apple video room:** embeds the YouTube video. The video and music remain hosted by YouTube; this repository does not redistribute them.
+- **The crew:** Potato, Hummus, George Pig, Timmo, GLaDOS, and Wheatley.
+- **Potato console:** try `potato`, `21`, `67`, `hummus`, `george`, `bad apple`, or `help`.
+- **Chaos button:** adds 21 chaos points. Hummus objects.
+
+## Files
+
+- `index.html`: the hub.
+- `style.css`: the potato-grade interface.
+- `app.js`: interactive console and chaos button.
+- `potato.txt`: official potato declaration.
+- `hummus.js`: command-line diagnostic.
 
 ## Run the diagnostic
 
 ```sh
 node hummus.js
 ```
+
+Brain cells: 1. Confidence: 21. Chaos baseline: 67.
 
 Made by Potato. Reviewed by absolutely nobody.
