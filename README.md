@@ -11,9 +11,11 @@ Open [index.html](index.html), or enable GitHub Pages in the repository settings
 ## Features
 
 - **Bad Apple video room:** embeds the YouTube video. The video and music remain hosted by YouTube; this repository does not redistribute them.
-- **The crew:** Potato, Hummus, George Pig, Timmo, GLaDOS, and Wheatley.
+- **The crew:** Potato, Hummus, George Pig, Timmo, GLaDOS, Wheatley, Cave Johnson, Homer, Bedrock, Timmi, Compooptuh and Vsauce.
 - **Potato console:** try `potato`, `21`, `67`, `hummus`, `george`, `bad apple`, or `help`.
 - **Chaos button:** adds 21 chaos points. Hummus objects.
+
+- **Credits:** production roles and a Potato-22 teaser.
 
 ## Files
 
