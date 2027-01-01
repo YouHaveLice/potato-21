@@ -17,6 +17,9 @@ Open [index.html](index.html), or enable GitHub Pages in the repository settings
 
 - **Credits:** production roles and a Potato-22 teaser.
 
+
+- **Video vault:** Bad Apple!!, WTF IS THIS IPHONE C*RN TIKTOK SERIES 😭, Sonic says if you're bored..., The Weirdest Animations On YouTube, supa meiro, (YTP) Cave Johnson has a stroke, and Jelly Mario VS Bowser | Level 8-4 RTX ON. Videos are embedded from YouTube and remain hosted there.
+
 ## Files
 
 - `index.html`: the hub.
